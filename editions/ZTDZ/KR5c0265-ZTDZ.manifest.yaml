@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0265/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0265/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 先天玄妙玉女太上聖母資傳仙道
+  date: '2015-08-29 00:55:13.788511'
+  source:
+    repository: kanripo
+    path: KR5c0265
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0265_000-ZTDZ.yaml, hash: 'sha256:4a42c47d9abaed22604f2dac199adb5ee2057cdf27b3d3d19462cddd20bbd6a2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0265_000-ZTDZ.markers.yaml, hash: 'sha256:4cf85c4c8673c9b80528f0bafd83137dec1d7414fec810d5f46622bd87704bbb'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0265_SJB_000-180689c
+    span:
+    - body
+    - 0
+    - 2734
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:99d33842f3bbcb4e96af313f062c911d5fd5173e7445b36379e1922a5c958106
